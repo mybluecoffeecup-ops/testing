@@ -1,0 +1,7 @@
+# Calendar sample data and generated previews hold personal trip details
+replies.json
+preview.json
+index.html
+*.svg
+kept/
+start.js

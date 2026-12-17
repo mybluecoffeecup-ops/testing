@@ -1,0 +1,41 @@
+{
+ "skill": "94bc71aa.b9045678",
+ "harness": "1.1",
+ "name": "Travel Board",
+ "prompt": "Travel Schedule widget: a dashboard of my travel plans inspired by manual split-flap departure boards in airports. Starting events come from my calendar (Google Calendar): flights, hotel stays, trains and trips.",
+ "look": {
+  "level": 3,
+  "style": "Split-flap board",
+  "idea": "Where I fly next, and how soon",
+  "hero": "Next destination on flap tiles",
+  "archetype": "board",
+  "palette": "near-black board, dark tiles, amber and white letters",
+  "type": "monospaced, 28 on tiles"
+ },
+ "hosts": [
+  "www.google.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Calendar",
+  "tools": [
+   "list_events"
+  ],
+  "reads": [
+   "list_events"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
